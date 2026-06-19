@@ -1,0 +1,5 @@
+TWP_Connect-ThermalWatcherPlusHost	History.txt
+サーマルウォッチャーPlus
+
+[1.00/2026/05/28]
+初版
